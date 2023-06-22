@@ -1,7 +1,20 @@
 # Design review (12-06-2023)
-
+Bij de design review van 12-06 zijn ik en mijn teamleden naar het kantoor van campspace gegaan. Hier kregen wij een kleine rondleiding en leerden we een aantal werknemers kennen. Bij de design review hebben wij ons designs gepresenteerd in figma en hebben we de volgende bevindingen waargenomen:
+* Minder data op de widget
+* Maak het simpeler
+* Geen javascript functies
+* Geen boeking via de widget maar een snelkoppeling naar de boekingspagina
+* De verhuurder niet op de widget
 
 # Prototype review (19-06-2023)
-
+Bij de prototype review van 19-06 hebben mijn teamleden en ik via google meet een meeting gehad om een prototype review in te plannen. Tijdens de prototype review lieten we onze prototypes zien en een stukje code aan susan en yvette. We hebben de volgende bevindingen waargenomen:
+* Het moet niet bestanden zijn
+* Maak het implementeerbaar met een klein stukje js code
 
 # Product review (22-06-2023)
+Bij de product review zijn mijn team en ik op bezoek gegaan bij de opdrachtgever Campspace. Wij moesten onze producten presenteren en daarbij kwam (bijna) het hele bedrijf mee kijken naar onze producten. Grotendeels was iedereen super positief en waren ze onder de indruk van onze producten. Na dat we hadden gepresenteerd kregen we kort een code review van Susan en de volgende bevindingen over mijn eigen code heb ik waargenomen:
+* backup data voor als de fetch niet werkt met het data inladen
+* geen error meldingen maar eerder fallback functions/data
+* Niet zoveel font weights inladen in het belang van performance
+* Fetch function boven de js bestand
+* JS logischere indeling geven
