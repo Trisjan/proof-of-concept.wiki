@@ -1,10 +1,27 @@
 # Doel van de opdracht
+## Doel vanuit school
+"_In de sprint Proof of Concept ga je een opdrachtgever helpen met een data-driven online concept. In deze mini-meesterproef laat je zien wat jij kan bereiken in 3 weken. Pas daarbij alle opgedane kennis en vaardigheden toe die je in semester 1 én semester 2 heb opgedaan._"
+Wat ik hieruit versta is dat je tijdens de opdracht met behulp van alle kennis die je door het hele jaar hebt opgedaan een product realiseert met technieken die van toepassing zijn voor de opdracht en opdrachtgever.
 
+## Doel vanuit de opdrachtgever
+Campspace wilt een widget voor het boeken zodat ze een stukje van campspace kunnen laten terug komen op de sites van de verhuurders. De verhuurders hebben soms een eigen website waarbij ze zelf ook schrijven over hun accomodatie maar dan gebruiken ze campspace als platform om hun accomodatie te verhuren. Campspace wilt dus dat er een subtiele widget beschikbaar is die verhuurders kunnen implementeren met een kleine stukje code zodat ze mensen vanaf de website van de verhuurder kunnen doorsturen naar campspace om het boeken waar te maken.
 
 # Wat wordt er van me gevraagd?
+Ze willen een widget op hun site die dan helemaal los staat van hun spacecamp website. Dat je een code kan kopiëren in hun add zodat ze zo kunnen starten. Het moet op elke apparaten of sites kunnen werken (google/ safari)
 
-
-# Wat ga ik gebruiken om dit te realiseren
-
+# Waar moet je opletten bij het maken van een component op andere websites?
+* Zorg ervoor dat een bron niet afhankelijk is van externe bronnen.
+* conflict met bestaande code: vermijd het gebruik van
+* Conflict met bestaande code: Vermijd het gebruik van variabelen of functienamen die mogelijk al in gebruik zijn op de website waarop het component wordt geplaatst. Dit voorkomt conflicten en zorgt ervoor dat het component correct functioneert, zelfs als de website al andere scripts bevat.
+* CSS-stijlen: gebruik unieke class of ID
+* Responsive design
+* Makkelijk kunnen implementeren op andere websites.
 
 # Definition of Done
+[] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
+[] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
+[] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
+[] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
+[] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
+[] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
+[] De code staat op Github en heeft een live url
