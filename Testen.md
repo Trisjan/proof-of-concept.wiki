@@ -11,6 +11,12 @@ Bij de prototype review van 19-06 hebben mijn teamleden en ik via google meet ee
 * Het moet niet bestanden zijn
 * Maak het implementeerbaar met een klein stukje js code
 
+# Code/Design review (16-06-2023)
+Bij de code/design review van 16-06 hebben we grotendeels gepraat over de gedragscriteria en hoe we dit konde bewijzen voor de assessment. Veel kwam er eerst niet van qua feedback. Uiteindelijk hebben we onze prototypes gepresenteerd op een grote scherm en hebben we daarna onze code laten zien. Ik kreeg alleen als feedback die dag dat mijn HTML moest laten valideren in de HTML validator, ook dat ik de width van de images in de HTML moest definen in de img element zodat deze niet verspringt op de site bij het inladen. Dit is een foto die ik heb gemaakt van mijn klasgenoot bij het presenteren van onze prototypes.
+
+![foto-codedesignreview-marco](https://github.com/Trisjan/proof-of-concept/assets/74552944/4f983880-3821-4a9c-a9c1-729f6d32c747)
+
+
 # Product review (22-06-2023)
 Bij de product review zijn mijn team en ik op bezoek gegaan bij de opdrachtgever Campspace. Wij moesten onze producten presenteren en daarbij kwam (bijna) het hele bedrijf mee kijken naar onze producten. Grotendeels was iedereen super positief en waren ze onder de indruk van onze producten. Na dat we hadden gepresenteerd kregen we kort een code review van Susan en de volgende bevindingen over mijn eigen code heb ik waargenomen:
 * backup data voor als de fetch niet werkt met het data inladen
@@ -18,3 +24,5 @@ Bij de product review zijn mijn team en ik op bezoek gegaan bij de opdrachtgever
 * Niet zoveel font weights inladen in het belang van performance
 * Fetch function boven de js bestand
 * JS logischere indeling geven
+
+![6dba381d-fdfb-49d0-90c8-6f18ad946557](https://github.com/Trisjan/proof-of-concept/assets/74552944/c7225831-73d3-446e-a339-2486fe12a4e0)
