@@ -9,6 +9,9 @@ Campspace wilt een widget voor het boeken zodat ze een stukje van campspace kunn
 # Wat wordt er van me gevraagd?
 Ze willen een widget op hun site die dan helemaal los staat van hun spacecamp website. Dat je een code kan kopiëren in hun add zodat ze zo kunnen starten. Het moet op elke apparaten of sites kunnen werken (google/ safari)
 
+# Waar liepen we tegen aan?
+Op de dag van 19-06 hadden we een prototype review. Bij de prototype review kwamen we erachter dat de opdrachtgever geen hele bestanden wou van css en html maar ze wou een one line code die simpel te implementeren was op een site van een ander. Deze techniek hadden we nog niet eerder gehad. We waren als team erg verbaast en vroegen haar naar hulp om het nog een keer uit te leggen en een voorbeeld te geven.
+
 # Waar moet je opletten bij het maken van een component op andere websites?
 * Zorg ervoor dat een bron niet afhankelijk is van externe bronnen.
 * conflict met bestaande code: vermijd het gebruik van
