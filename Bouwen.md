@@ -36,6 +36,8 @@ const createWidget = (data) => {
 };
 ```
 
+Voor de performance heb ik de "loading=lazy" gebruikt in de img element in de html.
+
 # CSS
 De css heb ik ook in een variabele gestopt zodat ik deze kan aanroepen in de variabele waar de html code in komt voor de styling. Ik definieer dat het een style element is.
 
