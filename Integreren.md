@@ -1,0 +1,2 @@
+Bij het integreren voor dit project heb ik gebruik gemaakt van github desktop. Doormiddel van github desktop heb ik mijn code kunnen pushen naar de site. Maar om dit project op een andere website te integreren heb je alleen de volgende code nodig:
+`<script src="https://cdn.rawgit.com/Trisjan/proof-of-concept/main/widget.js"></script>`
