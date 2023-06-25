@@ -6,6 +6,8 @@ Wat ik hieruit versta is dat je tijdens de opdracht met behulp van alle kennis d
 ## Doel vanuit de opdrachtgever
 Campspace wilt een widget voor het boeken zodat ze een stukje van campspace kunnen laten terug komen op de sites van de verhuurders. De verhuurders hebben soms een eigen website waarbij ze zelf ook schrijven over hun accomodatie maar dan gebruiken ze campspace als platform om hun accomodatie te verhuren. Campspace wilt dus dat er een subtiele widget beschikbaar is die verhuurders kunnen implementeren met een kleine stukje code zodat ze mensen vanaf de website van de verhuurder kunnen doorsturen naar campspace om het boeken waar te maken.
 
+_Userstory: Als verhuurder wil ik een widget op mijn website zodat mijn klanten naar de campspace website doorverwezen worden zodat ze kunnen boeken._
+
 # Wat wordt er van me gevraagd?
 Ze willen een widget op hun site die dan helemaal los staat van hun spacecamp website. Dat je een code kan kopiëren in hun add zodat ze zo kunnen starten. Het moet op elke apparaten of sites kunnen werken (google/ safari)
 
