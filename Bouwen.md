@@ -150,6 +150,12 @@ const addCSS = () => {
 };
 ```
 
+Het design is responsive doordat ik gebruik heb gemaakt van `width: 1vw` bij veel elementen. Het ontwerp is maar een kaartje dus opzich hoeft die niet heel veel te veranderen ook omdat er niet veel informatie op staat.
+
+```
+
+```
+
 # Fetch
 Om de widget dynamisch te maken met data uit een API heb ik een fetch gedaan naar de een API. Ik geef de data door aan de variabele waarbij de html en css wordt ingeladen
 ``` js
