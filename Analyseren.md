@@ -20,7 +20,6 @@ Bij de briefing bleek dat we geen API zouden mee krijgen vanuit de opdrachtgever
 
 # Waar moet je opletten bij het maken van een component op andere websites?
 * Zorg ervoor dat een bron niet afhankelijk is van externe bronnen.
-* conflict met bestaande code: vermijd het gebruik van
 * Conflict met bestaande code: Vermijd het gebruik van variabelen of functienamen die mogelijk al in gebruik zijn op de website waarop het component wordt geplaatst. Dit voorkomt conflicten en zorgt ervoor dat het component correct functioneert, zelfs als de website al andere scripts bevat.
 * CSS-stijlen: gebruik unieke class of ID
 * Responsive design
