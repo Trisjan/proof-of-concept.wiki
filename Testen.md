@@ -1,3 +1,15 @@
+# Design review (als team onder elkaar) (06-06-2023)
+Bij de design review van 06-06 heb ik samen met het team online een meeting gehouden, hierbij gingen we als team elkaar beoordelen en/of complimenteren om ons design. Bij de design review kreeg ik geen tips alleen tops, die luidde als volgt:
+* Mooie vormgeving
+* Goede border radius
+* Goed de styleguide gevolgd
+* Slim bedacht van de icon voor locatie (die had campspace zelf niet)
+
+Ik gaf ook feedback aan mijn teamgenoot: **Anouk**
+* Leuk idee van de kampeer mogelijkheden onder de foto
+* Aan de rechterkant niet alles centreren omdat alles niet even breed is, beter alles op 1 lijn zetten met de linkerzijde voor consistency.
+* Font-size oogt heel groot met zijn klein plaatje
+
 # Design review (12-06-2023)
 Bij de design review van 12-06 zijn ik en mijn teamleden naar het kantoor van campspace gegaan. Hier kregen wij een kleine rondleiding en leerden we een aantal werknemers kennen. Bij de design review hebben wij ons designs gepresenteerd in figma en hebben we de volgende bevindingen waargenomen:
 * Minder data op de widget
