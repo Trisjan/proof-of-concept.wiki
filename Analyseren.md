@@ -10,7 +10,11 @@ Campspace wilt een widget voor het boeken zodat ze een stukje van campspace kunn
 Ze willen een widget op hun site die dan helemaal los staat van hun spacecamp website. Dat je een code kan kopiëren in hun add zodat ze zo kunnen starten. Het moet op elke apparaten of sites kunnen werken (google/ safari)
 
 # Waar liepen we tegen aan?
+## Embed code voor widget
 Op de dag van 19-06 hadden we een prototype review. Bij de prototype review kwamen we erachter dat de opdrachtgever geen hele bestanden wou van css en html maar ze wou een one line code die simpel te implementeren was op een site van een ander. Deze techniek hadden we nog niet eerder gehad. We waren als team erg verbaast en vroegen haar naar hulp om het nog een keer uit te leggen en een voorbeeld te geven.
+
+## Geen API
+Bij de briefing bleek dat we geen API zouden mee krijgen vanuit de opdrachtgever zelf. Wij vroegen daarnaar en ze zei dat we die niet kregen. Dit was een knelpunt die bevonden werd tijdens de briefing. Daarna heeft de opdrachtgever verteld dat we een json file moesten aanmaken en deze als API moeten gebruiken om zo de widget op te bouwen zodat deze compatible is met een API.
 
 # Waar moet je opletten bij het maken van een component op andere websites?
 * Zorg ervoor dat een bron niet afhankelijk is van externe bronnen.
