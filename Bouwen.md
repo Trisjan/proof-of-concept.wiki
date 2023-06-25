@@ -150,10 +150,11 @@ const addCSS = () => {
 };
 ```
 
-Het design is responsive doordat ik gebruik heb gemaakt van `width: 1vw` bij veel elementen. Het ontwerp is maar een kaartje dus opzich hoeft die niet heel veel te veranderen ook omdat er niet veel informatie op staat.
+Het design is responsive doordat ik gebruik heb gemaakt van `width: 1vw` bij de font-sizes, en voor de breedte van het kaartje heb ik gebruik gemaakt van de "%". Het ontwerp is maar een kaartje dus opzich hoeft die niet heel veel te veranderen ook omdat er niet veel informatie op staat.
 
-```
-
+``` css
+width: 60%;
+font-size: 1.2vw;
 ```
 
 # Fetch
